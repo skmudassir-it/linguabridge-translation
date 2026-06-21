@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" width="200" height="50">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a3a6b"/>
+      <stop offset="100%" style="stop-color:#0d9488"/>
+    </linearGradient>
+  </defs>
+  <!-- Globe/Bridge icon -->
+  <g transform="translate(10, 5)">
+    <circle cx="20" cy="20" r="18" fill="none" stroke="url(#g)" stroke-width="2.5"/>
+    <ellipse cx="20" cy="20" rx="8" ry="18" fill="none" stroke="url(#g)" stroke-width="1.5"/>
+    <line x1="2" y1="20" x2="38" y2="20" stroke="url(#g)" stroke-width="1.5"/>
+    <!-- Bridge arcs on globe -->
+    <path d="M5 28 Q20 8 35 28" fill="none" stroke="#0d9488" stroke-width="2" stroke-linecap="round"/>
+    <path d="M5 12 Q20 32 35 12" fill="none" stroke="#1a3a6b" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <!-- Text -->
+  <text x="55" y="22" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#1a3a6b">LINGUA</text>
+  <text x="55" y="40" font-family="system-ui, sans-serif" font-weight="400" font-size="14" fill="#0d9488" letter-spacing="3">BRIDGE</text>
+</svg>
